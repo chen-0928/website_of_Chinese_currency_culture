@@ -1,0 +1,18 @@
+# Local settings and keys
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.key
+*.pem
+*.p12
+.openai/
+.wrangler/
+node_modules/
+outputs/
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+# Rebuild with node worker/build.mjs
+/dist/server/
